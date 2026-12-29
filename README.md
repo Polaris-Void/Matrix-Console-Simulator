@@ -30,7 +30,7 @@ echo [!] BYPASSING FIREWALL (LEVEL 4)...
 timeout /t 1 /nobreak >nul
 echo [!] ACCESS GRANTED. COMMENCING DATA STREAM...
 timeout /t 1 /nobreak >nul
-cd C:\
+cd /d C:\
 :loop
 dir /s
 goto loop
