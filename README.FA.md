@@ -2,7 +2,7 @@
 
 # Matrix-Console-Simulator — شبیه‌ساز کنسول ماتریکس
 
-**کنسول هکری سبز کلاسیک، در ۱۳ خط بچ. یک اسباب‌بازی، یک شوخی، یک اسکرین‌سیور با ابهت.**
+**کنسول هکری سبز کلاسیک، در 13 خط بچ. یک اسباب‌بازی، یک شوخی، یک اسکرین‌سیور با ابهت.**
 
 دابل‌کلیک کنید و کنسول سبز ماتریکسی می‌شود: توالی جعلی «نفوذ به مین‌فریم» و بعد فهرست بازگشتی بی‌پایان `C:\` که مثل جریان داده از جلوی چشم رد می‌شود. فقط درخت فایل خودتان را روی صفحهٔ خودتان *فهرست* می‌کند (نام، حجم و تاریخ، مثل `dir`) — هیچ چیز تغییر، حذف یا ارسال نمی‌شود.
 
@@ -10,7 +10,7 @@
 [![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#requirements-fa)
 [![بدون داده‌برداری](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy-fa)
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#requirements-fa)
-[![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
+[![مجوز آپاچی 2](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
 
 **دانلود مستقیم (V6):** [Matrix-Console-Simulator.bat](https://github.com/Polaris-Void/Matrix-Console-Simulator/releases/download/V6/Matrix-Console-Simulator.bat)
 
@@ -50,7 +50,7 @@ goto loop
 
 - ظاهر اصیل کنسول رترو بدون هیچ اسِتی: عنوان، رنگ، زمان‌بندی
 - «جریان داده» درخت فایل خودتان است — هر اجرا متفاوت دیده می‌شود
-- ۱۳ خط، در یک نگاه خوانا و راحت قابل دستکاری (مثلاً `color 0c`)
+- 13 خط، در یک نگاه خوانا و راحت قابل دستکاری (مثلاً `color 0c`)
 - بدون ادمین، بدون نصب، بدون شبکه، بدون هیچ نوشتنی
 
 <a name="requirements-fa"></a>
@@ -100,5 +100,5 @@ goto loop
 <a name="license-fa"></a>
 ## مجوز
 
-تحت [مجوز آپاچی ۲٫۰](LICENSE) منتشر شده است. برای سیاست امنیتی و سلب مسئولیت
+تحت [مجوز آپاچی 2.0](LICENSE) منتشر شده است. برای سیاست امنیتی و سلب مسئولیت
 حقوقی [SECURITY.md](SECURITY.md) را ببینید؛ مشکلات را از تب Issues گزارش دهید.
